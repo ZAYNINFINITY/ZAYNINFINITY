@@ -1,0 +1,31 @@
+name: Build profile visuals
+
+# Rebuilds the Featured Projects scroll and the About card (with the Kakashi peek
+# animation, embedded from kakashi_peek_transparent.png) whenever their sources change.
+on:
+  push:
+    branches: [main]
+    paths:
+      - scroll-builder/**
+      - kakashi_peek_transparent.png
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.x"
+      - run: pip install fonttools pillow
+      - run: python scroll-builder/build_all.py
+      - name: Commit regenerated files
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A assets && git add -u
+          git diff --cached --quiet || (git commit -m "Rebuild profile visuals" && git push)

@@ -1,0 +1,68 @@
+{
+  "title": "Featured Projects",
+  "projects": [
+    {
+      "name": "POS-IT",
+      "url": "https://github.com/ZAYNINFINITY/POS-it-Web",
+      "description": "Modular offline-capable POS for sales, inventory and business management.",
+      "tech": "MERN, Electron",
+      "status": "In Progress"
+    },
+    {
+      "name": "EzDex",
+      "url": "https://github.com/ZAYNINFINITY/EzDex",
+      "description": "Customized Android-to-Windows desktop experience.",
+      "tech": "Flutter, Dart, Rust",
+      "status": "In Progress"
+    },
+    {
+      "name": "FlowMetrica",
+      "url": "https://github.com/ZAYNINFINITY/FlowMetrica",
+      "description": "Network traffic analysis and diagnostic simulation using linear algebra.",
+      "tech": "React, MATLAB",
+      "status": "In Progress"
+    },
+    {
+      "name": "Foyer",
+      "url": "https://github.com/ZAYNINFINITY/flyrank-ai-internship",
+      "description": "3D interactive digital museum for developers with AI-powered exploration.",
+      "tech": "React, Three.js, OpenRouter",
+      "status": "Complete"
+    },
+    {
+      "name": "Car Auction Management System",
+      "url": "https://github.com/ZAYNINFINITY/CARAUCTION-MANAGEMENT-SYSTEM",
+      "description": "Auction platform with bidding, listings and user management.",
+      "tech": "Python",
+      "status": "Complete"
+    },
+    {
+      "name": "DSA Queue Visualizer",
+      "url": "https://github.com/ZAYNINFINITY/DSA-PROJ-V2",
+      "description": "Interactive visualization of queue data structures.",
+      "tech": "HTML, JavaScript",
+      "status": "Complete"
+    },
+    {
+      "name": "Collaborative Workspace",
+      "url": "https://github.com/ZAYNINFINITY/collaborative-workspace",
+      "description": "Real-time team collaboration tool.",
+      "tech": "JavaScript",
+      "status": "In Progress"
+    },
+    {
+      "name": "Budget Tracker",
+      "url": "https://github.com/ZAYNINFINITY/Budget-Tracker",
+      "description": "Personal finance manager with tracking and insights.",
+      "tech": "JavaScript",
+      "status": "Complete"
+    },
+    {
+      "name": "Hangman Game",
+      "url": "https://github.com/ZAYNINFINITY/Hangman",
+      "description": "Classic word-guessing game.",
+      "tech": "C++",
+      "status": "Complete"
+    }
+  ]
+}
