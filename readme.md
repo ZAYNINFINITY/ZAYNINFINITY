@@ -80,7 +80,7 @@
 <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=zayninfinity&theme=github_dark" alt="GitHub profile summary" width="99%"/>
 
 <img src="https://github-readme-stats.vercel.app/api?username=zayninfinity&show_icons=true&hide_border=true&bg_color=0B1020&title_color=E5262E&icon_color=E5262E&text_color=F3ECD6&ring_color=E5262E" alt="GitHub stats" width="49%"/>
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=zayninfinity&layout=compact&hide_border=true&bg_color=0B1020&title_color=E5262E&text_color=F3ECD6" alt="Top languages" width="49%"/>
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=zayninfinity&layout=compact&hide_border=true&bg_color=0B1020&title_color=E5262E&text_color=F3ECD6&size_weight=0.5&count_weight=1" alt="Top languages" width="49%"/>
 
 </div>
 
@@ -112,7 +112,7 @@
 
 <div align="center">
 
-<img src="assets/ui/tagline-genjutsu.svg" alt="Focus, strategy, and discipline are the keys to mastering any skill." width="800"/>
+<img src="assets/ui/tagline-genjutsu.svg" alt="Genjutsu, reviewed. Removed line: Trust what you see. Skip the review. Added line: Focus, strategy, and discipline are the keys to mastering any skill. Endure. Adapt. Prevail." width="800"/>
 
 <br/>
 

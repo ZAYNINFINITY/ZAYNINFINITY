@@ -226,7 +226,8 @@ def tagline():
             '<feDisplacementMap in="SourceGraphic" in2="n" scale="1.6" xChannelSelector="R" yChannelSelector="G">'
             '<animate attributeName="scale" values="1.6;1.6;5.5;1.6;1.6" keyTimes="0;.72;.8;.9;1" dur="8s" repeatCount="indefinite"/></feDisplacementMap></filter>')
     return svg(W, H, s, "Focus, strategy, and discipline are the keys to mastering any skill.", defs)
-write(UI / "tagline-genjutsu.svg", tagline())
+from genjutsu import genjutsu
+write(UI / "tagline-genjutsu.svg", genjutsu())
 print("ui assets:", sorted(p.name for p in UI.glob("*.svg")))
 
 # ------------------------------------------------------------------ header (name + typed roles) and footer
